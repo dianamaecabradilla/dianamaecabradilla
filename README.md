@@ -1,4 +1,4 @@
-# Hi, I'm Diana Mae
+# Hi, I'm Diana Mae 🎀
 
 I'm an IT student from La Union, Philippines. I build web apps and the APIs behind them.
 
